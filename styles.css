@@ -583,3 +583,4 @@ article.reading{max-width:720px;margin:auto}
   .portfolio .work p{margin-bottom:8px}
   .portfolio h1,.profile h1{font-size:26px}
 }
+.route-status{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);background:var(--paper);border:1px solid var(--line);border-radius:3px;padding:6px 12px;margin:0;font-size:13px;z-index:20;color:var(--muted)}
