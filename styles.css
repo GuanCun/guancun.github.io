@@ -57,8 +57,15 @@ header,footer{max-width:1080px}main{max-width:1080px}.layout{display:grid;grid-t
  .writing-space input,.writing-space textarea{font-size:16px;min-width:0}
 }
 .writing-space .editor h1{margin:16px 0 24px}
-.writer-title,.writer-topics,.writer-options{margin:16px 0}
-.writer-title summary,.writer-topics summary,.writer-options summary{font-size:14px;color:var(--muted);cursor:pointer;overflow-wrap:anywhere;min-height:36px}
+.writer-title,.writer-topics,.writer-date,.writer-options{margin:16px 0}
+.writer-title summary,.writer-topics summary,.writer-date summary,.writer-options summary{font-size:14px;color:var(--muted);cursor:pointer;overflow-wrap:anywhere;min-height:36px}
+.writer-date-controls{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;margin-top:12px}
+.writer-date-controls input{min-width:0}
+.writer-date-controls button,.writer-topics .topic-create button{min-height:44px}
+.writer-date-hint{margin:8px 0 0;font-size:13px}
+.writer-topics .topic-create{margin:12px 0 4px}
+#topic-create-status{margin:4px 0 0;font-size:13px}
+#topic-create-status:empty{display:none}
 .writer-title input{margin-top:8px}
 .writer-topics .topic-settings{border-top:0;margin:0;padding:8px 0}
 .writer-topics .topic-settings>h2,.writer-topics .topic-settings>p{display:none}
@@ -84,13 +91,16 @@ dialog button{position:fixed;right:16px;top:16px}
 .response label,.response textarea,.response input:not([hidden]){display:block;width:100%;margin:8px 0}
 .response textarea{min-height:120px}
 .owner-space summary,.owner-space button,.response button{min-height:44px;cursor:pointer}
-.topic-edit{display:grid;grid-template-columns:minmax(0,1fr) auto 72px auto;gap:8px;align-items:center;border-top:1px solid var(--line);padding:16px 0}
-.topic-edit select{grid-column:1/-2}
+.topic-edit{display:block;border-top:1px solid var(--line);padding:16px 0}
+.topic-edit-main{display:grid;grid-template-columns:minmax(0,1fr) auto 72px auto;gap:8px;align-items:center}
+.topic-edit-meta{margin:8px 0 0;font-size:13px}
+.topic-edit-actions{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-top:8px}
 .topic-edit input,.topic-edit select{min-width:0;max-width:100%;font-size:16px}
 .topic-edit input[type=checkbox]{width:auto}
+.topic-edit select{width:100%}
 .reading,.hero img{max-width:100%}
 article.reading{max-width:720px;margin:auto}
-@media(max-width:600px){.topic-edit{grid-template-columns:minmax(0,1fr) auto}.topic-edit select{grid-column:1}.topic-edit button{padding:6px 10px}.topics details a{display:inline-block;margin-right:16px}}
+@media(max-width:600px){.topic-edit-main{grid-template-columns:minmax(0,1fr) auto}.topic-edit-main input[name=label]{grid-column:1/-1}.topic-edit-main input[name=position]{width:72px;justify-self:end}.topic-edit-main button{grid-column:1/-1}.topic-edit-actions{grid-template-columns:minmax(0,1fr) auto}.topic-edit button{padding:6px 10px}.topics details a{display:inline-block;margin-right:16px}}
 .hljs-keyword,.hljs-tag,.hljs-built_in{color:var(--code-keyword)}
 .hljs-string,.hljs-attr{color:var(--code-string)}
 .hljs-comment{color:var(--muted);font-style:italic}
